@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>计算机网络刷题</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { display: grid; min-height: 100vh; min-height: 100svh; place-items: center; margin: 0; padding: 20px; color: #192e29; background: #f4f6f3; font: 16px/1.6 system-ui, sans-serif; }
+    main { width: min(100%, 430px); padding: clamp(20px, 6vw, 34px); border: 1px solid #d7e2db; border-radius: 15px; background: white; }
+    h1 { margin: 0 0 8px; font-size: clamp(23px, 6vw, 30px); line-height: 1.25; }
+    p { margin: 0; color: #52665f; }
+    button { min-height: 44px; margin-top: 16px; padding: 8px 18px; border: 0; border-radius: 8px; background: #17694f; color: white; font: inherit; cursor: pointer; }
+    :focus-visible { outline: 3px solid #17694f; outline-offset: 3px; }
+  </style>
+  <script src="open-quiz.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>计算机网络刷题</h1>
+    <p id="opening-status" role="status">正在打开题库…</p>
+    <button id="opening-retry" type="button" hidden>重试</button>
+    <noscript><p>请允许浏览器运行 JavaScript，然后用完整的刷题链接打开。</p></noscript>
+  </main>
+</body>
+</html>
